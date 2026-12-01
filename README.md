@@ -35,6 +35,7 @@
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Netskope AI Security Professional](https://jiholine10.tistory.com/862) <sub>2026.12.01</sub>
 - [[구성도] Netskope 프록시 체이닝&lpar;PXC&rpar; 구성](https://jiholine10.tistory.com/861) <sub>2026.11.26</sub>
 - [[구성도] Netskope IPsec 터널 구성](https://jiholine10.tistory.com/860) <sub>2026.11.26</sub>
 - [[구성도] Netskope GRE 터널 구성](https://jiholine10.tistory.com/859) <sub>2026.11.24</sub>
@@ -43,5 +44,4 @@
 - [[구성도] 깃허브 보안 설계](https://jiholine10.tistory.com/856) <sub>2026.11.13</sub>
 - [[구성도] Publisher DNS 동작 흐름](https://jiholine10.tistory.com/855) <sub>2026.11.13</sub>
 - [[구성도] Split 방식과 Proxy Chaining 방식](https://jiholine10.tistory.com/854) <sub>2026.11.13</sub>
-- [[구성도] Pre-Logon 동작방식&lpar;feat. 온프렘 디텍션&rpar;](https://jiholine10.tistory.com/853) <sub>2026.11.13</sub>
-- [[구성도] AI Gateway 동작 방식](https://jiholine10.tistory.com/852) <sub>2026.11.13</sub><!-- BLOG-POST-LIST:END -->
+- [[구성도] Pre-Logon 동작방식&lpar;feat. 온프렘 디텍션&rpar;](https://jiholine10.tistory.com/853) <sub>2026.11.13</sub><!-- BLOG-POST-LIST:END -->

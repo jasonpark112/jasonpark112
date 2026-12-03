@@ -35,6 +35,7 @@
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[DFIR] 파일 카빙과 pagefile.sys 분석](https://jiholine10.tistory.com/864) <sub>2026.12.03</sub>
 - [AI Stack&lpar;5 계층&rpar;](https://jiholine10.tistory.com/863) <sub>2026.12.02</sub>
 - [Netskope AI Security Professional](https://jiholine10.tistory.com/862) <sub>2026.12.01</sub>
 - [[구성도] Netskope 프록시 체이닝&lpar;PXC&rpar; 구성](https://jiholine10.tistory.com/861) <sub>2026.11.26</sub>
@@ -43,5 +44,4 @@
 - [[DFIR] 키워드&amp;middot;해시&amp;middot;GREP 심화 검색 핵심 정리](https://jiholine10.tistory.com/858) <sub>2026.11.19</sub>
 - [Gemini&amp;middot;ChatGPT&amp;middot;Claude 테넌트 제한 헤더&lpar;X-GoogApps, Workspace-Id, Org-Ids&rpar; 총정리](https://jiholine10.tistory.com/857) <sub>2026.11.13</sub>
 - [[구성도] 깃허브 보안 설계](https://jiholine10.tistory.com/856) <sub>2026.11.13</sub>
-- [[구성도] Publisher DNS 동작 흐름](https://jiholine10.tistory.com/855) <sub>2026.11.13</sub>
-- [[구성도] Split 방식과 Proxy Chaining 방식](https://jiholine10.tistory.com/854) <sub>2026.11.13</sub><!-- BLOG-POST-LIST:END -->
+- [[구성도] Publisher DNS 동작 흐름](https://jiholine10.tistory.com/855) <sub>2026.11.13</sub><!-- BLOG-POST-LIST:END -->

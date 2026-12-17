@@ -35,7 +35,8 @@
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Netskope Client IdP 연동: SAML과 SCIM](https://jiholine10.tistory.com/868) <sub>2026.12.15</sub>
+- [DSPM 정의](https://jiholine10.tistory.com/869) <sub>2026.12.16</sub>
+- [Netskope Client IdP 연동 - SAML과 SCIM](https://jiholine10.tistory.com/868) <sub>2026.12.15</sub>
 - [[악성코드 분석 보고서] KoiVM 속에 숨은 로더:dotRunpeX가 AveMaria를 주입하기까지](https://jiholine10.tistory.com/867) <sub>2026.12.13</sub>
 - [[악성코드 분석 보고서] KoiVM 속에 숨은 로더:dotRunpeX가 AveMaria를 주입하기까지](https://jiholine10.tistory.com/866) <sub>2026.12.13</sub>
 - [[DFIR] 파일 카빙과 pagefile.sys 분석](https://jiholine10.tistory.com/864) <sub>2026.12.03</sub>
@@ -43,5 +44,4 @@
 - [Netskope AI Security Professional](https://jiholine10.tistory.com/862) <sub>2026.12.01</sub>
 - [[구성도] Netskope 프록시 체이닝&lpar;PXC&rpar; 구성](https://jiholine10.tistory.com/861) <sub>2026.11.26</sub>
 - [[구성도] Netskope IPsec 터널 구성](https://jiholine10.tistory.com/860) <sub>2026.11.26</sub>
-- [[구성도] Netskope GRE 터널 구성](https://jiholine10.tistory.com/859) <sub>2026.11.24</sub>
-- [[DFIR] 키워드&amp;middot;해시&amp;middot;GREP 심화 검색 핵심 정리](https://jiholine10.tistory.com/858) <sub>2026.11.19</sub><!-- BLOG-POST-LIST:END -->
+- [[구성도] Netskope GRE 터널 구성](https://jiholine10.tistory.com/859) <sub>2026.11.24</sub><!-- BLOG-POST-LIST:END -->

@@ -35,6 +35,7 @@
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Netskope API Data Protection으로 S3 민감정보 탐지하기](https://jiholine10.tistory.com/870) <sub>2026.12.18</sub>
 - [DSPM 정의](https://jiholine10.tistory.com/869) <sub>2026.12.16</sub>
 - [Netskope Client IdP 연동 - SAML과 SCIM](https://jiholine10.tistory.com/868) <sub>2026.12.15</sub>
 - [[악성코드 분석 보고서] KoiVM 속에 숨은 로더:dotRunpeX가 AveMaria를 주입하기까지](https://jiholine10.tistory.com/867) <sub>2026.12.13</sub>
@@ -43,5 +44,4 @@
 - [AI Stack&lpar;5 계층&rpar;](https://jiholine10.tistory.com/863) <sub>2026.12.02</sub>
 - [Netskope AI Security Professional](https://jiholine10.tistory.com/862) <sub>2026.12.01</sub>
 - [[구성도] Netskope 프록시 체이닝&lpar;PXC&rpar; 구성](https://jiholine10.tistory.com/861) <sub>2026.11.26</sub>
-- [[구성도] Netskope IPsec 터널 구성](https://jiholine10.tistory.com/860) <sub>2026.11.26</sub>
-- [[구성도] Netskope GRE 터널 구성](https://jiholine10.tistory.com/859) <sub>2026.11.24</sub><!-- BLOG-POST-LIST:END -->
+- [[구성도] Netskope IPsec 터널 구성](https://jiholine10.tistory.com/860) <sub>2026.11.26</sub><!-- BLOG-POST-LIST:END -->
